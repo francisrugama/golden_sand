@@ -28,7 +28,7 @@ Antes de comenzar a utilizar esta plantilla, asegúrate de tener instalado:
 1. Clona este repositorio en tu máquina local:
 
     ```bash
-    git clone https://github.com/StevenU21/golden_sand](https://github.com/limberrodriguezCT/Golden_sand.git
+    git clone https://github.com/francisrugama/golden_sand.git
     ```
 
 2. Navega a la carpeta del proyecto:
